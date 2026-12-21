@@ -1,0 +1,30 @@
+name: Avisar de un fallo
+description: Cuéntame qué ha pasado en Pokémon Elysium en castellano.
+title: "[Elysium] "
+body:
+  - type: dropdown
+    id: parte
+    attributes:
+      label: Parte
+      options:
+        - A
+        - B
+        - Traspaso de A a B
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de la traducción y CRC32 del juego parcheado
+      placeholder: "0.1 · A 5F7B3D63 o B 4951FD18"
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Dónde y cómo ocurre?
+      description: Indica el lugar, qué hiciste, qué ocurrió y qué esperabas. Puedes incluir una captura sin datos personales. No adjuntes el juego.
+    validations:
+      required: true
+  - type: input
+    id: equipo
+    attributes:
+      label: ¿En qué consola o emulador juegas?
