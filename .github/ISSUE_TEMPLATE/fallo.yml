@@ -16,7 +16,7 @@ body:
     id: version
     attributes:
       label: Versión de la traducción y CRC32 del juego parcheado
-      placeholder: "0.1 · A 5F7B3D63 o B 4951FD18"
+      placeholder: "0.2 · A 52607900 o B 9169AD4E"
   - type: textarea
     id: pasos
     attributes:
